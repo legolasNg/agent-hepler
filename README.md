@@ -1,6 +1,10 @@
 # Agent Helper
 
-## system prompt in claude code
+## Prompts
+
+ [cchistory](https://cchistory.mariozechner.at/)
+
+### system prompt in claude code
 
 ````markdown
 Avoid over-engineering. Only make changes that are directly requested or clearly necessary. Keep solutions simple and focused.
@@ -14,19 +18,40 @@ Avoid over-engineering. Only make changes that are directly requested or clearly
 - Avoid backwards-compatibility hacks like renaming unused _vars, re-exporting types, adding // removed comments for removed code, etc. If you are certain that something is unused, you can delete it completely.
 ````
 
-> [cchistory](https://cchistory.mariozechner.at/)
+## Agent
+
+[pi-mono](https://github.com/badlogic/pi-mono)
+
+[hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+[opencode](https://github.com/anomalyco/opencode)
+
+[codex](https://github.com/openai/codex)
 
 ## Skills
 
-
-### ui
+### design
 
 [impeccable.style](https://github.com/pbakaus/impeccable)
 
 [Taste-Skill](https://github.com/Leonxlnx/taste-skill)
+
+[awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
 ### process
 
 [gstack](https://github.com/garrytan/gstack)
 
 [superpowers](https://github.com/obra/superpowers)
+
+### code
+
+[andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
+
+[agent-skills](https://github.com/addyosmani/agent-skills)
+
+[Skills](https://github.com/Dimillian/Skills)
+
+### search
+
+[autoresearch](https://github.com/uditgoenka/autoresearch)
