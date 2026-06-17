@@ -44,6 +44,8 @@ Avoid over-engineering. Only make changes that are directly requested or clearly
 
 [superpowers](https://github.com/obra/superpowers)
 
+[ponytail](https://github.com/DietrichGebert/ponytail)
+
 ### code
 
 [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
